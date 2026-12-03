@@ -31,7 +31,7 @@ const FloatingChat: React.FC<FloatingChatProps> = ({ patientId }) => {
     try {
       // ⚠️ لينك الـ n8n بتاعك (كما هو بدون تغيير) ⚠️
       const response = await fetch(
-        'http://localhost:5678/webhook-test/clinic-chat',
+        'http://localhost:5678/webhook/clinic-chat',
         {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
